@@ -17,7 +17,9 @@ scheduled session that started after the competition opened (3 Dec 2026
 
 - `main.ts` (Node 22, standard library only) copies `game/` and
   `screenshots/` to the output and writes `dossier.json` with `buildDossier`
-  from `vendor/makefun-game.ts` (kit copy, byte-for-byte).
+  from `vendor/makefun-game.ts` (kit copy, byte-for-byte). Written by the
+  agent in this session (same behaviour as the kit starter's main.ts,
+  verified: the dossier it writes is byte-identical).
 - `game/` — static files, no network: `index.html` and
   `src/{config,world,render,input,shots,main,random}.js`. No libraries.
 - `screenshots/` — 3 real renders of the game in Chrome: title, mid-race,
@@ -48,6 +50,9 @@ scheduled session that started after the competition opened (3 Dec 2026
 - Browser play-test (live Chrome): title renders, Space starts the race,
   car moves, speed readout leaves 0, lap counter shows LAP 1 / 3.
   (Details from the browser run; see the submission report.)
+- Screenshot fix: the grandstand label overlapped the race-clock HUD, so
+  the grandstand moved to the top-right of the start straight; screenshots
+  were re-taken from the fixed code.
 - `MAKEFUN_OUTPUT_DIR=out node main.ts` builds `out/dossier.json` with no
   refusals.
 
