@@ -172,12 +172,12 @@ export function createRenderer(canvas) {
         void along;
       }
     }
-    // Grandstand beside the start straight.
+    // Grandstand beside the start straight, clear of the HUD panels.
     context.fillStyle = PALETTE.grandstand;
-    context.fillRect(560, 52, 220, 34);
+    context.fillRect(820, 56, 220, 34);
     context.fillStyle = '#78909c';
-    for (let i = 0; i < 8; i += 1) context.fillRect(568 + i * 26, 58, 18, 8);
-    text('NEON COAST GP', 670, 78, 15, PALETTE.text, 'center', 'bold');
+    for (let i = 0; i < 8; i += 1) context.fillRect(828 + i * 26, 62, 18, 8);
+    text('NEON COAST GP', 930, 82, 15, PALETTE.text, 'center', 'bold');
   }
 
   function drawCar(car, isPlayer) {
